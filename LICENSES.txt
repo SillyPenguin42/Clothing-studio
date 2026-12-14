@@ -1,0 +1,13 @@
+Clothing Studio (phone version) - third-party components
+
+IS-Net / DIS general-use model ("Standard")  - Apache License 2.0
+  https://github.com/xuebinqin/DIS  (ONNX export distributed with rembg, https://github.com/danielgatis/rembg)
+  Converted to 8-bit weights for this app.
+BiRefNet-lite model ("Best quality")         - MIT License, Copyright (c) 2024 ZhengPeng
+  https://github.com/ZhengPeng7/BiRefNet  (ONNX export: huggingface.co/onnx-community/BiRefNet_lite-ONNX)
+ONNX Runtime Web                             - MIT License, Copyright (c) Microsoft Corporation
+React, React DOM                             - MIT License, Copyright (c) Meta Platforms, Inc. and affiliates
+fflate                                       - MIT License, Copyright (c) 2023 Arjun Barrett
+
+All of these licences allow commercial use. Full licence texts:
+  https://www.apache.org/licenses/LICENSE-2.0   https://opensource.org/license/mit

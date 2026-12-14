@@ -1,0 +1,21 @@
+{
+ "isnet": {
+  "parts": [
+   "isnet.part0",
+   "isnet.part1",
+   "isnet.part2"
+  ],
+  "bytes": 46360717
+ },
+ "birefnet_lite": {
+  "parts": [
+   "birefnet_lite.part0",
+   "birefnet_lite.part1",
+   "birefnet_lite.part2",
+   "birefnet_lite.part3",
+   "birefnet_lite.part4",
+   "birefnet_lite.part5"
+  ],
+  "bytes": 114538221
+ }
+}
