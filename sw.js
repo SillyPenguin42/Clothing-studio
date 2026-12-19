@@ -52,8 +52,9 @@ async function shell(event) {
     if (hit) return isolate(hit)
   }
   try {
-    const res = await fetch(req)
-    if (res.ok && req.method === 'GET') cache.put(req, res.clone())
+    // the page: always ask the website whether it changed, never an old copy from the browser
+    const res = await (isPage ? fetch(new Request(req, { cache: 'no-cache' })) : fetch(req))
+    if (res.ok && req.method === 'GET' && !new URL(req.url).searchParams.has('v')) cache.put(req, res.clone())
     return isolate(res)
   } catch (e) {
     const hit = (await cache.match(req, { ignoreSearch: isPage })) || (isPage && (await cache.match(new URL('./', self.registration.scope).href)))
